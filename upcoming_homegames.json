@@ -1,13 +1,5 @@
 [
   {
-    "mannschaft": "Jugend I",
-    "gegner": "TV/DJK Hammelburg",
-    "heimspiel": true,
-    "datum": "04.12.2026",
-    "uhrzeit": "19:00",
-    "ort": "Hohenroth"
-  },
-  {
     "mannschaft": "2. Mannschaft",
     "gegner": "SV Frankenheim II",
     "heimspiel": false,
