@@ -1,18 +1,18 @@
 [
   {
-    "mannschaft": "1. Mannschaft",
-    "gegner": "TSV Stangenroth",
-    "heimspiel": false,
-    "datum": "12.12.2026",
-    "uhrzeit": "16:30",
-    "ort": "Ort nicht angegeben"
-  },
-  {
     "mannschaft": "2. Mannschaft",
     "gegner": "TTC Mellrichstadt II",
     "heimspiel": true,
     "datum": "15.01.2027",
     "uhrzeit": "19:00",
     "ort": "Hohenroth"
+  },
+  {
+    "mannschaft": "1. Mannschaft",
+    "gegner": "RSV Concordia Wollbach",
+    "heimspiel": false,
+    "datum": "16.01.2027",
+    "uhrzeit": "17:30",
+    "ort": "Ort nicht angegeben"
   }
 ]
